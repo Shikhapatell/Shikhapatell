@@ -34,7 +34,7 @@ A synthetic incident summarizer that converts noisy events into a concise execut
 
 ---
 
-## Selected Earlier Projects, Reframed for AI and Platform Work
+##  Earlier Projects
 
 ### [AMD - Automated Project Tracking](https://github.com/Shikhapatell/AMD_Project/blob/main/README.md)
 **Snowflake, PySpark, Power BI, Python, program intelligence**
