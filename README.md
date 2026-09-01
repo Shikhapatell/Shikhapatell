@@ -6,7 +6,7 @@ I'm a platform and technical program builder focused on AI-assisted infrastructu
 
 My recent work sits at the intersection of **AI agents, platform engineering, Kubernetes, technical program execution, and data-driven operations**. This profile highlights public-safe projects inspired by the kinds of problems I enjoy solving: infrastructure troubleshooting, developer experience, workflow automation, and intelligent engineering systems.
 
-[LinkedIn](https://www.linkedin.com/in/shikhapatell/) | [GitHub](https://github.com/Shikhapatell)
+[LinkedIn](https://www.linkedin.com/in/shikhapatell/) | [GitHub](https://github.com/Shikhapatell) | [Resume](./assets/Shikha_Patel_Resume.pdf)
 
 ---
 
