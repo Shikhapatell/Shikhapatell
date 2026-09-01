@@ -1,0 +1,7 @@
+[
+  {"time": "09:05", "type": "alert", "service": "feature-api", "severity": "warning", "message": "p95 latency above 1000ms for 15 minutes"},
+  {"time": "09:08", "type": "kubernetes", "service": "feature-api", "severity": "warning", "message": "readiness probe failures increased after dependency timeout"},
+  {"time": "09:12", "type": "alert", "service": "gpu-node-pool", "severity": "critical", "message": "available GPU memory below scheduling threshold"},
+  {"time": "09:20", "type": "action", "service": "feature-api", "severity": "info", "message": "rolled back recent config change and watched restart count stabilize"},
+  {"time": "09:31", "type": "action", "service": "scheduler", "severity": "info", "message": "identified high-memory pending jobs with zero eligible nodes"}
+]

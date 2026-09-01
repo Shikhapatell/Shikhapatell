@@ -1,0 +1,59 @@
+{
+  "jobs": [
+    {
+      "job_id": "48291",
+      "queue": "gpu-long",
+      "state": "PEND",
+      "reason": "Requested GPU memory exceeds available node capacity",
+      "requested_gpus": 4,
+      "requested_gpu_memory_gb": 96,
+      "eligible_nodes": 0,
+      "user": "research-user"
+    },
+    {
+      "job_id": "61502",
+      "queue": "cpu-standard",
+      "state": "RUN",
+      "reason": "Healthy",
+      "requested_gpus": 0,
+      "eligible_nodes": 12,
+      "user": "batch-user"
+    }
+  ],
+  "kubernetes": [
+    {
+      "service": "feature-api",
+      "namespace": "ml-platform",
+      "symptom": "timeouts",
+      "pod_status": "CrashLoopBackOff",
+      "recent_event": "Readiness probe failed after dependency timeout",
+      "restart_count": 8
+    },
+    {
+      "service": "training-orchestrator",
+      "namespace": "ml-platform",
+      "symptom": "slow scheduling",
+      "pod_status": "Pending",
+      "recent_event": "Insufficient cpu on available nodes",
+      "restart_count": 0
+    }
+  ],
+  "monitoring": [
+    {
+      "alert": "High API latency",
+      "severity": "warning",
+      "service": "feature-api",
+      "metric": "p95_latency_ms",
+      "value": 2800,
+      "threshold": 1000
+    },
+    {
+      "alert": "Node GPU memory pressure",
+      "severity": "critical",
+      "service": "gpu-node-pool",
+      "metric": "gpu_memory_available_gb",
+      "value": 18,
+      "threshold": 64
+    }
+  ]
+}

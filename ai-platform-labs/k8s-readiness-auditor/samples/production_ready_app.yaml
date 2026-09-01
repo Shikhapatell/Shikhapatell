@@ -1,0 +1,57 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: feature-api
+  labels:
+    app: feature-api
+    owner: ml-platform
+    environment: production
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: feature-api
+  template:
+    metadata:
+      labels:
+        app: feature-api
+        owner: ml-platform
+        environment: production
+    spec:
+      securityContext:
+        runAsNonRoot: true
+      containers:
+        - name: api
+          image: example/feature-api:1.0.0
+          ports:
+            - containerPort: 8080
+          readinessProbe:
+            httpGet:
+              path: /ready
+              port: 8080
+          livenessProbe:
+            httpGet:
+              path: /healthz
+              port: 8080
+          resources:
+            requests:
+              cpu: "250m"
+              memory: "256Mi"
+            limits:
+              cpu: "500m"
+              memory: "512Mi"
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: feature-api
+  labels:
+    app: feature-api
+    owner: ml-platform
+    environment: production
+spec:
+  selector:
+    app: feature-api
+  ports:
+    - port: 80
+      targetPort: 8080

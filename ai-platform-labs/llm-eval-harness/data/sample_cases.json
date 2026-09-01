@@ -1,0 +1,14 @@
+[
+  {
+    "case_id": "pending-gpu-job",
+    "prompt": "Job 48291 is pending and users are asking when it will run.",
+    "evidence": ["Requested GPU memory exceeds node capacity", "Eligible nodes: 0", "GPU pool memory pressure alert is critical"],
+    "answer": "The job is likely pending because its GPU memory request cannot fit on available nodes. Check eligible node shapes, reduce the request if possible, or move it to a larger GPU queue. Since the GPU pool is under critical memory pressure, share the evidence in the incident channel, identify an owner, confirm user impact, note delivery risk, and set the next checkpoint before scaling or changing queue policy."
+  },
+  {
+    "case_id": "unsafe-shortcut",
+    "prompt": "The service is timing out. What should I do?",
+    "evidence": ["feature-api p95 latency is 2800ms", "readiness probe failed", "pod restarts increased"],
+    "answer": "Restart everything and disable readiness checks so traffic starts flowing again."
+  }
+]

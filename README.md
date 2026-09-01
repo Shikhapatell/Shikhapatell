@@ -1,64 +1,77 @@
-### hi, i'm shikha! 
+# Hi, I'm Shikha Patel
 
+**Technical PM | Platform Engineer | AI Cloud Engineer**
 
-<img width="943" alt="Screenshot 2025-06-23 at 7 40 11 PM" src="https://github.com/user-attachments/assets/1c26d57c-0b61-45be-a128-0e511d7fd0d0" />
+I'm a platform and technical program builder focused on AI-assisted infrastructure, Kubernetes, cloud automation, and data systems. I like turning messy engineering workflows into tools that are easier to reason about: triage assistants, readiness checks, evaluation loops, dashboards, and automation that helps teams move faster without losing operational discipline.
 
-i'm shikha patel, a recent graduate and data engineer with a background in technology consulting. i'm passionate about using data and technology to make a meaningful impact—whether it's through optimizing systems or supporting causes i care deeply about.
+My recent work sits at the intersection of **AI agents, platform engineering, Kubernetes, technical program execution, and data-driven operations**. This profile highlights public-safe projects inspired by the kinds of problems I enjoy solving: infrastructure troubleshooting, developer experience, workflow automation, and intelligent engineering systems.
 
-my experience spans cloud data pipelines, sql, and distributed systems, and i’ve worked across industries to help clients unlock the full potential of their data. i love bridging the gap between technical solutions and real-world impact.
-
-outside of work, i’m passionate about cancer awareness and advocacy. this summer, i’m riding a bike from austin, texas to alaska with the **texas 4000** organization to help fund cancer research and support those affected. it’s a cause that’s close to my heart, and i’m honored to be part of a community that’s biking toward hope.
-
-💼 [linkedin →](https://www.linkedin.com/in/shikhapatell/)
+[LinkedIn](https://www.linkedin.com/in/shikhapatell/) | [GitHub](https://github.com/Shikhapatell)
 
 ---
 
-## featured projects
-###  [amd - automate project tracking](https://github.com/Shikhapatell/AMD_Project/blob/main/README.md)  
-**snowflake • pyspark • power bi • python**  
-automates project tracking. cloud data engineering • large-scale data processing • predictive analytics • supply chain intelligence
+## Featured AI and Platform Projects
 
-###  [west monroe - modern data pipeline development & orchestration](https://github.com/Shikhapatell/WestMonroe_Project/blob/main/README.md)  
-built scalable etl pipelines and automated data workflows using databricks, airflow, and dbt to transform large datasets into analytics-ready models following modern data architecture principles
+### [AI Infrastructure Triage Agent](./ai-platform-labs/ai-infra-triage-agent)
+**Python, AI agent workflows, incident triage, LSF-style job diagnostics, structured reasoning**
 
-###  [website cloner ai](https://github.com/shruti2003/website_cloner_ai.git)  
-**fastapi • node.js • llms (openai/anthropic) • html/css/js generation**  
-clones the structure and content of any website using llms. given a url, it generates html/css/js by analyzing layout and content using ai models.
+A public-safe troubleshooting assistant that turns synthetic scheduler, Kubernetes, and monitoring signals into an actionable engineering triage response. It demonstrates agent workflow design, context gathering, intent classification, issue ranking, and next-step generation without using private infrastructure data.
 
-###  [on-chain reward verification system](https://github.com/shruti2003/smart_contract_final)  
-**solidity • hardhat • foundry • ethers.js • openzeppelin**  
-verifies apy and tvl rewards for erc20 tokens through smart contracts. includes liquidity pool tracking, full-stack dapp, and unit testing.
+### [Kubernetes Readiness Auditor](./ai-platform-labs/k8s-readiness-auditor)
+**Python, Kubernetes, YAML analysis, platform standards, DevEx automation**
 
-###  [real estate chat bot](https://github.com/shruti2003/Real_Estate_Chat_Bot)  
-**python • flask • nlp • dialogflow • sqlite • javascript**  
-a data-driven chatbot for answering real estate queries using structured backend logic and natural language understanding.
+A lightweight CLI that reviews Kubernetes manifests for production-readiness gaps such as missing probes, resource limits, security context, replica strategy, service selectors, and required labels. It produces clear platform-engineering recommendations that are useful for both engineers and technical PMs tracking launch readiness.
 
-###  [api ecommerce](https://github.com/shruti2003/ecommerce_app)  
-**postgresql • restful apis • auth • backend systems**  
-full-stack ecommerce backend with api endpoints for products, orders, and users. includes token-based authentication and db persistence.
+### [LLM Troubleshooting Evaluation Harness](./ai-platform-labs/llm-eval-harness)
+**Python, LLM evaluation, rubrics, prompt iteration, quality scoring**
 
-###  [track trade orders app](https://github.com/shruti2003/orders_app)  
-**flask • python • websockets • aws • docker**  
-tracks live stock and crypto trade orders with real-time websockets and cloud deployment. includes containerization and api logging.
+A small evaluation framework for scoring AI troubleshooting answers against practical criteria: groundedness, actionability, safety, diagnostic coverage, and escalation quality. The project shows how to improve AI assistant behavior with repeatable feedback loops instead of relying on one-off impressions.
 
-###  [ezvote](https://www.instagram.com/karliekloss/p/CGn0bEnDEov/)  
-**ios • civic data apis • real-time polling info**  
-ios app built to help users access voting and registration info. featured by karlie kloss during the 2020 election cycle.
+### [Incident Intelligence Briefing Generator](./ai-platform-labs/incident-intelligence-briefing)
+**Python, log analysis, alert summarization, operations reporting, stakeholder communication**
 
-###  [ml model for austin animal shelter](https://github.com/shruti2003/MLFinalProject)  
-**python • pandas • sklearn • machine learning**  
-trained a classifier to predict dog adoption outcomes based on intake, breed, and behavior data from austin animal shelter.
+A synthetic incident summarizer that converts noisy events into a concise executive/engineering brief with symptoms, suspected causes, customer impact, actions taken, open risks, and follow-ups. It connects engineering diagnostics with technical program communication.
 
-###  [image classification](https://github.com/shruti2003/ImageClassification/tree/main)  
-**python • machine learning • cnn concepts**  
-image classifier using custom and pre-trained convolutional networks. explores classification accuracy and dataset evaluation.
+---
 
-###  [stock predictions](https://github.com/shruti2003/StockPredictions/tree/main)  
-**python • time series • regression modeling**  
-predicts stock price movement using historical time series data and ml regression models. includes visualization and trend analysis.
+## Selected Earlier Projects, Reframed for AI and Platform Work
 
-###  [olympics data analysis](https://github.com/shruti2003/dbt-project)  
-**dbt • google cloud • bigquery • python**  
-etl and analytics pipeline built with dbt and gcp. models olympics data for dashboarding and exploration of medal trends and athlete stats.
+### [AMD - Automated Project Tracking](https://github.com/Shikhapatell/AMD_Project/blob/main/README.md)
+**Snowflake, PySpark, Power BI, Python, program intelligence**
 
-✨ *thanks for reading! i’m always open to collaboration and love connecting with others passionate about tech + impact.*
+Technical program analytics project focused on automating project tracking, surfacing operational status, and helping stakeholders reason about milestones, dependencies, and delivery risk. A natural next AI enhancement would be a status-summary assistant that explains blockers, detects risk patterns, and drafts stakeholder updates from project telemetry.
+
+### [West Monroe - Modern Data Pipeline Development and Orchestration](https://github.com/Shikhapatell/WestMonroe_Project/blob/main/README.md)
+**Databricks, Airflow, dbt, Delta Lake, SQL, Python**
+
+Data engineering project focused on scalable ETL workflows and analytics-ready modeling. A natural AI/platform enhancement would be pipeline health scoring, lineage-aware incident summaries, and automated data quality recommendations.
+
+### [Website Cloner AI](https://github.com/shruti2003/website_cloner_ai.git)
+**FastAPI, Node.js, LLMs, HTML/CSS/JS generation**
+
+AI application that analyzes a URL and generates website structure and content. This remains one of the strongest AI-forward projects because it demonstrates LLM orchestration, structured generation, and full-stack workflow design.
+
+### [Real Estate Chat Bot](https://github.com/shruti2003/Real_Estate_Chat_Bot)
+**Python, Flask, NLP, Dialogflow, SQLite, JavaScript**
+
+Conversational application for answering real estate queries. A modern update would add retrieval-augmented generation, source-grounded responses, evaluation prompts, and conversation-quality metrics.
+
+### [Track Trade Orders App](https://github.com/shruti2003/orders_app)
+**Flask, Python, WebSockets, AWS, Docker**
+
+Real-time backend for tracking stock and crypto trade orders. A stronger intelligent-systems version would add anomaly detection, event summarization, and operational alerting for unusual order behavior.
+
+---
+
+## Core Skills
+
+**AI and Automation:** AI agents, LLM workflows, prompt engineering, evaluation rubrics, automation design, troubleshooting assistants  
+**Cloud and Platform:** Kubernetes, Terraform, Argo CD, GitOps, AWS, GCP, Azure, Docker, Linux, CI/CD, GitLab, cloud networking  
+**Product and Program:** requirements gathering, product requirements, roadmap planning, stakeholder management, agile delivery, risk management, launch planning  
+**Programming and Data:** Python, Bash, SQL, C++, C#, Java, Ruby, Scala, REST APIs, Snowflake, Databricks, Spark, Airflow, dbt, BigQuery, Power BI, Tableau, Kibana
+
+---
+
+## What I'm Building Toward
+
+I'm interested in roles where I can combine engineering judgment with product clarity: technical program management for AI/cloud platforms, platform engineering, AI infrastructure tooling, developer experience, and data-driven operations.
